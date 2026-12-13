@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kurt Angelo Sangalang — BSIT student at Urdaneta City University." />
+  <title>Kurt Angelo Sangalang</title>
+  <link rel="icon" type="image/png" href="images/favgg.jpg" />
+
+  <!-- Google Fonts (Only external link permitted) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip to main content for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Kurt Angelo Sangalang Home">
+        <span>KURT.DEV</span>
+        <span class="brand-square" aria-hidden="true"></span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">HOME</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">ABOUT ME</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">SKILLS</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">ACHIEVEMENTS</a></li>
+        <li><a href="#gallery" class="nav-link" data-section="gallery">GALLERY</a></li>
+      </ul>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+          <!-- Moon Icon (shown in Light Mode) -->
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <!-- Sun Icon (shown in Dark Mode) -->
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn hamburger-btn"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+    <section id="home" class="hero-section section-anchor">
+      <div class="container hero-grid">
+        <!-- Left Column: Identity, Typing Tagline, Socials, Bio, CTAs -->
+        <div class="hero-content reveal">
+          <p class="eyebrow">HI, I'M</p>
+          <h1 class="hero-title">KURT ANGELO SANGALANG</h1>
+
+          <!-- Role Tags + Vanilla JS Typing Tagline -->
+          <div class="tag-strip" aria-label="Roles and specialty">
+            <span class="meta-tag">BSIT STUDENT @ UCU</span>
+            <span class="tag-slash" aria-hidden="true">/</span>
+            <span class="meta-tag">WEB, MOBILE &amp; GAME DEV</span>
+            <span class="tag-slash" aria-hidden="true">/</span>
+            <span class="meta-tag typing-tag">
+              <span id="typing-text" aria-live="polite">SELF-TAUGHT DEVELOPER</span><span class="typing-cursor" aria-hidden="true">_</span>
+            </span>
+          </div>
+
+          <!-- Square Bordered Social Links -->
+          <div class="social-row" aria-label="Social profiles">
+            <a href="https://github.com/kurt090213/" target="_blank" rel="noopener noreferrer" class="social-box" aria-label="GitHub profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/kurtangelo.sangalang/" target="_blank" rel="noopener noreferrer" class="social-box" aria-label="Facebook profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="mailto:kurtangelosangalang66@gmail.com" class="social-box" aria-label="Email Arvin">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Left-bordered Monospace Intro -->
+          <p class="hero-intro">
+            I am a Bachelor of Science in Information Technology student at Urdaneta City University. I am passionate about technology and interested in learning more about web development and programming. I enjoy exploring new ideas, developing my skills, and creating projects that allow me to express my creativity. As I continue my journey in IT, I aim to gain more knowledge and become a skilled IT professional.
+          </p>
+
+          <!-- Primary & Secondary Call-to-Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#gallery" class="cta-primary-wrap">
+              <span class="cta-primary-label">VIEW GALLERY</span>
+              <span class="cta-primary-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </span>
+            </a>
+
+            <a href="#about" class="btn-outline cta-secondary">
+              <span>ABOUT ME</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Circular Stamp Portrait Badge -->
+        <div class="hero-badge-col reveal">
+          <div class="circular-stamp">
+            <!-- Rotating Circular SVG Text -->
+            <svg class="stamp-ring" viewBox="0 0 260 260" aria-hidden="true">
+              <defs>
+                <path id="stampCirclePath" d="M 130, 130 m -104, 0 a 104,104 0 1,1 208,0 a 104,104 0 1,1 -208,0" />
+              </defs>
+              <text class="stamp-text">
+                <textPath href="#stampCirclePath" startOffset="0%">
+                  KURT ANGELO SANGALANG * BSIT STUDENT * URDANERA CITY, PH *
+                </textPath>
+              </text>
+            </svg>
+
+            <!-- Center Portrait Frame -->
+            <div class="stamp-photo-frame">
+              <img
+                src="images/GEEZ (4).jpg"
+                alt="Portrait of Arvin Saluria Jr."
+                class="stamp-photo"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="fallback-initials">KAS</span>
+                <span class="fallback-sub">images/profile.jpg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Width Tech Stack Strip (Matches Screenshot 1 Footer Bar) -->
+      <div class="tech-strip-wrapper">
+        <div class="container tech-strip-header">
+          <span>// CORE STACK &amp; AI WORKFLOW</span>
+          <span>13 TOOLS — ACTIVE</span>
+        </div>
+        <div class="tech-strip-bar">
+          <div class="container tech-strip-items" aria-label="Technologies and AI tools">
+            <span class="tech-chip">HTML5</span>
+            <span class="tech-chip">CSS3</span>
+            <span class="tech-chip">JAVASCRIPT</span>
+            <span class="tech-chip">TAILWIND CSS</span>
+            <span class="tech-chip">LARAVEL</span>
+            <span class="tech-chip">PYTHON</span>
+            <span class="tech-chip">FIGMA</span>
+            <span class="tech-chip">GIT &amp; GITHUB</span>
+            <span class="tech-chip">CHATGPT</span>
+            <span class="tech-chip">CLAUDE</span>
+            <span class="tech-chip">CURSOR</span>
+            <span class="tech-chip">GROK</span>
+            <span class="tech-chip">GEMINI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME SECTION ==================== -->
+    <section id="about" class="section-block section-anchor">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">[ 01 ] — WHO I AM</p>
+          <h2 class="section-title">ABOUT ME</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Photo Placeholder Card -->
+          <div class="about-photo-card reveal">
+            <div class="about-photo-box">
+              <img
+                src="images/GEEZ (4).jpg"
+                alt="Kurt Angelo Sangalang at Urdaneta City University"
+                class="about-photo-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="photo-fallback about-fallback">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>PHOTO PLACEHOLDER</span>
+                <small>Add images/profile.jpg</small>
+              </div>
+            </div>
+            <div class="about-photo-caption">
+              <span>STATUS: OPEN FOR COLLABORATION</span>
+              <span class="status-dot" aria-hidden="true"></span>
+            </div>
+          </div>
+
+<!-- Bio + Quick Facts Grid -->
+          <div class="about-details reveal">
+            <div class="about-bio-box">
+              <p>
+                Hello! I'm <strong>Kurt Angelo Sangalang</strong>, a BSIT student from <strong>San Jose, Urdaneta City, Pangasinan, Philippines</strong>. I am currently studying at <strong>Urdaneta City University (UCU)</strong>, where I continue to explore the world of Information Technology.
+              </p>
+              <p>
+                I am interested in <strong>technology, computers, and web development</strong>. I enjoy learning new things, discovering how websites and applications work, and improving my skills through different activities and projects.
+              </p>
+              <p>
+                As I continue my journey as an IT student, my goal is to gain more knowledge, develop my abilities, and become a successful IT professional in the future.
+              </p>
+            </div>
+
+            <!-- Quick Facts Cards (Brutalist Numbered Cards) -->
+            <div class="facts-grid">
+              <article class="brutal-card fact-card">
+                <span class="fact-num">01</span>
+                <h3 class="fact-label">EDUCATION</h3>
+                <p class="fact-value">BSIT - Urdaneta City University</p>
+              </article>
+
+              <article class="brutal-card fact-card">
+                <span class="fact-num">02</span>
+                <h3 class="fact-label">LOCATION</h3>
+                <p class="fact-value">Urdaneta City, Pangasinan, PH</p>
+              </article>
+
+              <article class="brutal-card fact-card">
+                <span class="fact-num">03</span>
+                <h3 class="fact-label">INTEREST</h3>
+                <p class="fact-value">Technology, Web Design and Programming</p>
+              </article>
+
+              <article class="brutal-card fact-card">
+                <span class="fact-num">04</span>
+                <h3 class="fact-label">HOBBIES</h3>
+                <p class="fact-value">Cubing, Basketball, Chess, and Pigeons</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS SECTION ==================== -->
+    <section id="skills" class="section-block section-anchor">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">[ 02 ] — TECHNICAL</p>
+          <h2 class="section-title">SKILLS</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-container">
+          <!-- Group 1: Frontend & UI Design -->
+          <article class="brutal-card skill-group-card reveal">
+            <div class="card-top-row">
+              <span class="card-index">[ 01 ]</span>
+              <span class="card-badge">FRONTEND &amp; DESIGN</span>
+            </div>
+            <h3 class="card-heading">CLIENT-SIDE &amp; UI</h3>
+            <p class="card-subtext">Crafting responsive layouts, interactive interfaces, and wireframes.</p>
+
+            <div class="skill-bars-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>HTML5</span>
+                  <span>92%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency">
+                  <div class="progress-fill" data-progress="92"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>CSS3</span>
+                  <span>88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency">
+                  <div class="progress-fill" data-progress="88"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>JavaScript (ES6+)</span>
+                  <span>84%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+                  <div class="progress-fill" data-progress="84"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>Tailwind CSS <em>(Learning)</em></span>
+                  <span>65%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Tailwind CSS learning progress">
+                  <div class="progress-fill" data-progress="65"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>Figma</span>
+                  <span>80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Figma proficiency">
+                  <div class="progress-fill" data-progress="80"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 2: Backend, Scripting & Version Control -->
+          <article class="brutal-card skill-group-card reveal">
+            <div class="card-top-row">
+              <span class="card-index">[ 02 ]</span>
+              <span class="card-badge">BACKEND &amp; DEVOPS</span>
+            </div>
+            <h3 class="card-heading">SERVER &amp; WORKFLOW</h3>
+            <p class="card-subtext">Building server-side logic, automation scripts, and versioned repositories.</p>
+
+            <div class="skill-bars-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>Laravel</span>
+                  <span>76%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100" aria-label="Laravel proficiency">
+                  <div class="progress-fill" data-progress="76"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>Python</span>
+                  <span>78%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency">
+                  <div class="progress-fill" data-progress="78"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span>Git &amp; GitHub</span>
+                  <span>85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub proficiency">
+                  <div class="progress-fill" data-progress="85"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Workflow Sub-panel -->
+            <div class="ai-tools-box">
+              <p class="ai-tools-title">// AI TOOLS</p>
+              <div class="ai-pill-grid">
+                <span class="ai-pill">ChatGPT</span>
+                <span class="ai-pill">Claude</span>
+                <span class="ai-pill">Cursor</span>
+                <span class="ai-pill">Grok</span>
+                <span class="ai-pill">Gemini</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ACHIEVEMENTS SECTION ==================== -->
+    <section id="achievements" class="section-block section-anchor">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">[ 03 ] — CERTIFICATIONS &amp; MILESTONES</p>
+          <h2 class="section-title">ACHIEVEMENTS</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Achievement 01 -->
+          <!-- Achievement 01 -->
+          <article class="brutal-card achievement-card reveal">
+            <div class="achievement-header">
+              <span class="big-num">01</span>
+              <span class="achievement-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </span>
+            </div>
+            <h3 class="achievement-title">CERTIFICATE OF PARTICIPATION: UNDERSTANDING THE SELF</h3>
+            <p class="achievement-issuer">
+              <span>Urdaneta City University — College of Human Sciences</span>
+              <span aria-hidden="true">↗</span>
+            </p>
+            <p class="achievement-desc">
+              Actively participated in the Understanding the Self seminar entitled “Plot Twist, I'm Okay: Cultivating Emotional Well-Being and Resilience” held on November 16, 2026 at the Urdaneta City Cultural and Sports Center.
+            </p>
+            <time class="achievement-date" datetime="2026-11-16">NOVEMBER 16, 2026</time>
+          </article>
+
+          <!-- Achievement 02 -->
+          <article class="brutal-card achievement-card reveal">
+            <div class="achievement-header">
+              <span class="big-num">02</span>
+              <span class="achievement-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </span>
+            </div>
+            <h3 class="achievement-title">ACADEMIC EXCELLENCE AWARD (WITH HIGH HONORS)</h3>
+            <p class="achievement-issuer">
+              <span>DepEd — Don Antonio Bongolan Memorial High School</span>
+              <span aria-hidden="true">↗</span>
+            </p>
+            <p class="achievement-desc">
+              Recognized as an Academic Achiever (With High Honors) in Grade 12 - Maharlika with a 95% average for the First Semester of School Year 2025–2026 on November 21, 2025.
+            </p>
+            <time class="achievement-date" datetime="2025-11-21">NOVEMBER 21, 2025</time>
+          </article>
+
+          <!-- Achievement 03 -->
+          <article class="brutal-card achievement-card reveal">
+            <div class="achievement-header">
+              <span class="big-num">03</span>
+              <span class="achievement-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </span>
+            </div>
+            <h3 class="achievement-title">AI LITERACY &amp; RESPONSIBLE USE</h3>
+            <p class="achievement-issuer">
+              <span>Mapúa University &amp; Arizona State University®</span>
+              <span aria-hidden="true">↗</span>
+            </p>
+            <p class="achievement-desc">
+              Certified in practical AI literacy, prompt engineering principles, and ethical integration of generative AI tools in modern software workflows.
+            </p>
+            <time class="achievement-date" datetime="2026">2026</time>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. GALLERY SECTION ==================== -->
+    <section id="gallery" class="section-block section-anchor">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">[ 04 ] — SNAPSHOTS</p>
+          <h2 class="section-title">GALLERY</h2>
+        </div>
+
+        <!-- Field Records Top Bar (Matches Screenshot 2 Strip) -->
+        <div class="gallery-bar reveal">
+          <span>// MOMENTS CAPTURED W HER</span>
+          <span></span>
+        </div>
+
+        <!-- Responsive 6-Photo Grid -->
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="brutal-card gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-index="0" aria-label="Enlarge Frame 01: Development Setup">
+              <div class="gallery-thumb">
+                <img
+                  src="images/GEEZ (1).jpg"
+                  alt="Frame 01 — Development workspace and coding setup"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback gallery-fallback">
+                  <span>[ FRAME_01 ]</span>
+                  <small>images/photo1.jpg</small>
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span>[ 01 ] CYCLING JOURNEY</span>
+                <span aria-hidden="true">+</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="brutal-card gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-index="1" aria-label="Enlarge Frame 02: UCU Campus Life">
+              <div class="gallery-thumb">
+                <img
+                  src="images/GEEZ (2).jpg"
+                  alt="Frame 02 — Urdaneta City University BSIT milestone"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback gallery-fallback">
+                  <span>[ FRAME_02 ]</span>
+                  <small>images/photo2.jpg</small>
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span>[ 02 ] W HER</span>
+                <span aria-hidden="true">+</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="brutal-card gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-index="2" aria-label="Enlarge Frame 03: Web Project Build">
+              <div class="gallery-thumb">
+                <img
+                  src="images/GEEZ (3).jpg"
+                  alt="Frame 03 — Frontend web architecture prototype"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback gallery-fallback">
+                  <span>[ FRAME_03 ]</span>
+                  <small>images/photo3.jpg</small>
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span>[ 03 ] W HER</span>
+                <span aria-hidden="true">+</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
